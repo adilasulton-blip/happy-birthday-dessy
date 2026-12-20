@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Untuk Desy, cewekku</title>
+<meta name="claude:search" content="Halaman kejutan ulang tahun romantis untuk Desy dari pacarnya. Berisi piringan hitam berputar dengan fotonya, surat cinta, galeri foto berpasangan seperti polaroid, lagu honeybee, dan lilin ulang tahun yang bisa ditiup. Warna cokelat madu dan emas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Figtree:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1b120d;--bg2:#2a1a12;--ink:#f6e9d8;--mute:#c9b39b;--honey:#f0b23c;--blush:#e8a8a0;--wine:#5a1f2b;
+--serif:"Fraunces",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--sans);overflow-x:hidden}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:0 1.4rem}
+section{padding:5rem 0}
+
+/* gate */
+#gate{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;text-align:center;padding:2rem;transition:opacity .8s,visibility .8s}
+#gate.gone{opacity:0;visibility:hidden}
+#gate h1{font-size:clamp(1.9rem,7vw,2.8rem);font-style:italic}
+#gate p{margin:0;color:var(--mute);max-width:26ch}
+.btn{font:500 1rem var(--sans);background:var(--honey);color:#2a1a12;border:0;border-radius:999px;padding:.85rem 1.9rem;cursor:pointer}
+.btn:hover{background:#f7c862}
+.btn:focus-visible,#pl:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
+
+/* record */
+.disc{--s:min(78vw,380px);width:var(--s);height:var(--s);border-radius:50%;position:relative;flex:none;
+background:repeating-radial-gradient(circle,#0d0806 0 2px,#1d1410 3px 4px),#0d0806;
+box-shadow:0 0 0 2px #000,0 30px 70px rgba(0,0,0,.6),0 0 80px rgba(240,178,60,.12);animation:spin 9s linear infinite;animation-play-state:paused}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 20%,rgba(255,255,255,.09) 25%,transparent 32% 70%,rgba(255,255,255,.07) 76%,transparent 82%)}
+.disc .lb{position:absolute;inset:31%;border-radius:50%;background:center/cover var(--ph);border:4px solid var(--honey)}
+.disc .lb::after{content:"";position:absolute;inset:44%;border-radius:50%;background:var(--bg)}
+.disc.small{--s:130px}
+.playing .disc{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* hero */
+#hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4rem;text-align:center;padding:3rem 1.4rem;
+background:radial-gradient(ellipse at 50% 30%,#3b2417 0,var(--bg) 65%)}
+#hero h1{font-size:clamp(2.6rem,10vw,4.6rem);font-style:italic;font-weight:600}
+#hero p{margin:.8rem 0 0;color:var(--mute);font-size:1.1rem}
+.hint{font-size:.9rem;color:var(--mute);opacity:.8}
+
+/* letter */
+#surat h2,#galeri h2{font-size:2.1rem;font-style:italic;margin-bottom:2rem}
+#surat p{font-family:var(--serif);font-size:1.2rem;line-height:1.85;margin:0 0 1.4rem;font-weight:400}
+.sign{font-style:italic;color:var(--honey)}
+
+/* gallery */
+#galeri{background:var(--bg2)}
+.flow{display:flex;flex-direction:column;gap:3.2rem;max-width:880px;margin:0 auto;padding:0 1.4rem}
+figure{margin:0;background:#f7ecdc;color:#3a2519;padding:.7rem .7rem 1.1rem;width:min(100%,360px);box-shadow:0 18px 40px rgba(0,0,0,.45);align-self:center;transform:rotate(-1.6deg)}
+figure:nth-child(even){transform:rotate(1.8deg)}
+figure img{display:block;width:100%;height:auto;max-height:70svh;object-fit:cover}
+figcaption{font-family:var(--serif);font-style:italic;font-size:1.05rem;line-height:1.5;padding:.9rem .4rem 0}
+@media(min-width:720px){figure:nth-child(odd){align-self:flex-start}figure:nth-child(even){align-self:flex-end}figure{width:min(100%,400px)}}
+
+/* candle */
+#lilin{text-align:center}
+#lilin h2{font-size:2.1rem;font-style:italic;margin-bottom:.6rem}
+#lilin>.wrap>p{color:var(--mute);margin:0 0 2rem}
+.cake{width:200px;margin:0 auto 1.8rem;display:block}
+.flame{transform-origin:100px 52px;animation:fl 1.2s ease-in-out infinite alternate}
+.out .flame{display:none}
+@keyframes fl{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.92,1.08) rotate(3deg)}}
+#final{max-height:0;opacity:0;overflow:hidden;transition:max-height 1.2s,opacity 1.2s}
+.out #final{max-height:40rem;opacity:1}
+#final h3{font-family:var(--serif);font-size:1.9rem;font-weight:600;font-style:italic;margin:2rem 0 1rem}
+#final p{margin:0 0 1rem}
+.bit{position:fixed;top:-20px;width:14px;height:16px;background:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);z-index:60;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+footer{text-align:center;color:var(--mute);font-size:.9rem;padding:1rem 1.4rem 5rem}
+
+/* player */
+#pl{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:.7rem;background:rgba(27,18,13,.88);border:1px solid #4a3224;border-radius:999px;padding:.35rem 1rem .35rem .35rem;color:var(--ink);font:500 .9rem var(--sans);cursor:pointer;backdrop-filter:blur(8px)}
+#pl .disc{--s:38px;box-shadow:none;animation-duration:4s}
+#pl .disc .lb{inset:30%;border-width:2px}
+#pl .disc .lb::after{display:none}
+
+@media(prefers-reduced-motion:reduce){.disc{animation:none!important}.flame{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<audio id="au" loop preload="auto" src="assets/honeybee.mp3"></audio>
+
+<div id="gate">
+  <div class="disc small" style="--ph:url(assets/foto-10.jpg)"></div>
+  <h1>Ada kejutan untuk Desy</h1>
+  <p>Nyalakan suara, lalu ketuk tombol di bawah.</p>
+  <button class="btn" id="open">Buka kejutan</button>
+</div>
+
+<main id="app">
+<header id="hero">
+  <div class="disc" style="--ph:url(assets/foto-10.jpg)"></div>
+  <div>
+    <h1>Selamat ulang tahun, Desy</h1>
+    <p>Untuk cewekku, dari aku yang paling sayang kamu.</p>
+  </div>
+  <span class="hint">Gulir ke bawah, ada yang mau aku ceritakan.</span>
+</header>
+
+<section id="surat"><div class="wrap">
+  <h2>Surat kecil untukmu</h2>
+  <p>Desy, besok hari spesialmu. Aku ingin kamu tahu, hari itu juga spesial buatku, karena aku punya alasan untuk bilang betapa bersyukurnya aku ada kamu.</p>
+  <p>Terima kasih sudah sabar menghadapiku, sudah tertawa di lelucon recehku, dan tetap tinggal di hari-hari yang tidak mudah.</p>
+  <p>Aku tidak punya kata yang cukup indah, jadi aku kumpulkan foto-foto kita dan satu lagu. Di setiap potongannya ada aku yang sayang sekali sama kamu.</p>
+  <p>Semoga umur barumu penuh tawa, sehat, dan semua doa baikmu dijawab satu per satu. Kalau boleh, izinkan aku jadi orang yang ada di sampingmu saat itu terjadi.</p>
+  <p class="sign">Selamat ulang tahun, sayangku.</p>
+</div></section>
+
+<section id="galeri">
+  <div class="wrap"><h2>Potongan-potongan kita</h2></div>
+  <div class="flow">
+    <figure><img alt="Desy berhijab krem, dagu bertumpu pada tangan" src="assets/foto-10.jpg"><figcaption>Diam-diam, kamu selalu bikin aku jatuh cinta lagi.</figcaption></figure>
+    <figure><img alt="Desy berhijab putih menatap kamera" src="assets/foto-8.jpg"><figcaption>Tatapan ini yang bikin duniaku berhenti sebentar.</figcaption></figure>
+    <figure><img alt="Desy berhijab hitam di kafe" src="assets/foto-9.jpg"><figcaption>Cantik itu kamu, bahkan di hari yang biasa saja.</figcaption></figure>
+    <figure><img alt="Kita berdua berswafoto, kamu bersandar tangan di pipi" src="assets/foto-4.jpg"><figcaption>Kamu dan aku, di dunia kecil yang kita bikin sendiri.</figcaption></figure>
+    <figure><img alt="Kita berpose hati di ruang piringan hitam" src="assets/foto-6.jpg"><figcaption>Kalau cinta punya bentuk, mungkin seperti ini.</figcaption></figure>
+    <figure><img alt="Kamu bersandar di kepalaku sambil tersenyum" src="assets/foto-7.jpg"><figcaption>Sandarkan kepalamu di sini, kapan pun kamu lelah.</figcaption></figure>
+    <figure><img alt="Kita berdua di bioskop" src="assets/foto-3.jpg"><figcaption>Tempat favoritku: di sebelahmu.</figcaption></figure>
+    <figure><img alt="Kita berfoto lewat cermin di kafe" src="assets/foto-1.jpg"><figcaption>Ke mana pun, asal sama kamu.</figcaption></figure>
+    <figure><img alt="Kita berdua berfoto lewat kaca mobil" src="assets/foto-2.jpg"><figcaption>Hari biasa jadi luar biasa karena ada kamu.</figcaption></figure>
+  </div>
+</section>
+
+<section id="lilin"><div class="wrap">
+  <h2>Satu permintaan terakhir</h2>
+  <p>Buat permohonan di hatimu, lalu tiup lilinnya.</p>
+  <svg class="cake" viewBox="0 0 200 190" role="img" aria-label="Kue ulang tahun dengan satu lilin">
+    <g class="flame"><path d="M100 14c10 14 14 22 14 30a14 14 0 0 1-28 0c0-8 4-14 14-30z" fill="#f0b23c"/><path d="M100 28c5 7 7 11 7 15a7 7 0 0 1-14 0c0-4 2-8 7-15z" fill="#fff3c9"/></g>
+    <rect x="96" y="56" width="8" height="34" rx="2" fill="#e8a8a0"/>
+    <rect x="30" y="90" width="140" height="42" rx="8" fill="#f7ecdc"/>
+    <path d="M30 104q12 14 23 0t23 0 23 0 23 0 23 0 23 0v-6a8 8 0 0 0-8-8H38a8 8 0 0 0-8 8z" fill="#e8a8a0"/>
+    <rect x="18" y="132" width="164" height="46" rx="8" fill="#7a2c3a"/>
+    <rect x="12" y="176" width="176" height="8" rx="4" fill="#3a2519"/>
+  </svg>
+  <button class="btn" id="blow">Tiup lilin</button>
+  <div id="final">
+    <h3>Semoga yang terbaik jadi milikmu.</h3>
+    <p>Apa pun yang kamu minta barusan, aku ikut mengaminkan. Dan satu hal yang pasti: aku sayang kamu, hari ini, besok, dan seterusnya.</p>
+    <p class="sign">Selamat ulang tahun, Desy. Dari pacarmu.</p>
+  </div>
+</div></section>
+<footer>Lagu: “honeybee” oleh Olivia Rodrigo</footer>
+</main>
+
+<button id="pl" aria-label="Putar atau jeda lagu"><span class="disc" style="--ph:url(assets/foto-10.jpg)"></span><span id="plt">Jeda lagu</span></button>
+
+<script>
+(function(){
+var au=document.getElementById('au'),body=document.body,t=document.getElementById('plt');
+function sync(){var on=!au.paused;body.classList.toggle('playing',on);t.textContent=on?'Jeda lagu':'Putar lagu'}
+au.addEventListener('play',sync);au.addEventListener('pause',sync);
+document.getElementById('open').onclick=function(){
+  document.getElementById('gate').classList.add('gone');
+  var p=au.play();if(p&&p.catch)p.catch(function(){});
+  window.scrollTo(0,0);
+};
+document.getElementById('pl').onclick=function(){au.paused?au.play():au.pause()};
+document.getElementById('blow').onclick=function(){
+  var s=document.getElementById('lilin');s.classList.add('out');this.style.display='none';
+  for(var i=0;i<36;i++){var b=document.createElement('i');b.className='bit';
+    b.style.left=Math.random()*100+'vw';b.style.animationDuration=(3+Math.random()*3)+'s';b.style.animationDelay=(Math.random()*1.2)+'s';
+    b.style.opacity=.6+Math.random()*.4;document.body.appendChild(b);
+    setTimeout(function(x){x.remove()},8000,b)}
+  setTimeout(function(){document.getElementById('final').scrollIntoView({behavior:'smooth',block:'center'})},500);
+};
+})();
+</script>
+</body>
+</html>
